@@ -1,1 +1,1 @@
-此项目与[LunarClient](https://lunarclient.com)无任何关系, 并不是魔改
+此项目与[LunarClient](https://lunarclient.com)无任何关系, 并不是魔改, 部分代码来自[FDPClient](https://github.com/SkidderMC/FDPClient)
