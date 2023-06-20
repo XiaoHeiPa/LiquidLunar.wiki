@@ -6,4 +6,4 @@ Welcome to the LiquidLunar wiki!
 
 [Discord](https://discord.gg/rCqCepgWJc)
 
-If you have questions or find a bug, please create a [issue](https://github.com/CubeWhy/LiquidLunar/issues)
+If you have questions or find a bug, please create an [issue](https://github.com/CubeWhy/LiquidLunar/issues)
